@@ -7,7 +7,7 @@
 ## 十分钟开始
 
 ```bash
-git clone <PUBLIC_REPO_URL> rewire-yourself
+git clone https://github.com/lynnete07/rewire-yourself.git
 cd rewire-yourself
 ./scripts/init.sh
 ./scripts/validate.sh
