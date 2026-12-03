@@ -1,0 +1,7 @@
+interface:
+  display_name: "Rewire Yourself"
+  short_description: "在真实情境中恢复选择空间，并用结果逐渐个性化"
+  default_prompt: "先处理我当前的真实情境，一次只给一个可拒绝的下一步；现场默认不记录。"
+
+policy:
+  allow_implicit_invocation: true
