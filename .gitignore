@@ -1,0 +1,20 @@
+# Private runtime data. Keep the directory explanation, ignore everything else.
+contexts/*
+!contexts/README.md
+
+# Local configuration and secrets.
+.env
+.env.*
+!.env.example
+
+# Operating-system and editor files.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temporary and generated files.
+tmp/
+*.log
