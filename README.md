@@ -1,5 +1,7 @@
 # Rewire Yourself
 
+**简体中文** | [English](README_EN.md)
+
 一个由 AI 陪练、能够随真实使用逐渐个性化的生活能力训练系统。
 
 它帮助你处理那些很重要、会重复出现，却很少有人系统教过的事情：安放情绪、作出现实决策、把计划变成行动、在压力后恢复，以及建立关系边界。你不需要先理解一套心理学理论，也不需要先整理完整人生经历。发生了什么，就从那里开始。
@@ -71,7 +73,7 @@ cd rewire-yourself
 
 本地文件不等于本地模型。你使用的云端 AI Agent 可能接收它读取的内容，请根据该服务的隐私政策决定是否写入高敏感信息。你随时可以说“不要记录”；现场支持本来也默认不记录。无需填写诊断、完整经历或长期目标才能开始。
 
-公开前仍应运行 `./scripts/validate.sh` 并人工检查 `git status` 与待提交内容。详见 [隐私与发布边界](docs/privacy-and-release.md)。
+详见 [隐私与发布边界](docs/privacy-and-release.md)。
 
 ## 适用边界
 
@@ -87,12 +89,10 @@ Rewire Yourself 是生活能力练习和反思工具，不是诊断、心理治�
 
 项目入口是 [AGENTS.md](AGENTS.md)。兼容 Codex、Claude Code、Cursor、OpenCode 及其他能够读取本地文件的 Agent；不同产品的文件发现机制可能不同，最稳妥的方式是明确要求它先读取 `AGENTS.md`。
 
-可选 Skill 位于 `.agents/skills/rewire-yourself/SKILL.md`。如你的工作区有自己的 Skill 索引，把该目录链接或复制进其发现路径，并只保留这一份根 Skill。不要把 `contexts/` 复制进公共 Skill 或其他仓库。
-
 ## 开发与验证
 
 ```bash
 ./scripts/validate.sh
 ```
 
-产品范围、结构决策和行为测试分别见 [PRD](docs/prd.md)、[RFC](docs/rfc.md) 与 [测试说明](docs/test.md)。公开主张和来源边界见 [证据与限制](docs/evidence-and-limitations.md) 与 [Provenance](docs/provenance.md)。MIT License 适用于仓库内原创内容与代码；第三方产品和书籍名称仍属于其各自权利人。
+产品范围和行为测试分别见 [PRD](docs/prd.md) 与 [测试说明](docs/test.md)。公开主张和来源边界见 [证据与限制](docs/evidence-and-limitations.md)。MIT License 适用于仓库内原创内容与代码；第三方产品和书籍名称仍属于其各自权利人。
