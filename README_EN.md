@@ -2,97 +2,84 @@
 
 [简体中文](README.md) | **English**
 
-An AI-guided life skills practice system that becomes personal through real-world use.
+An AI-guided life skills practice system that becomes increasingly personal over time.
 
-It helps you work with important, recurring situations that few people are systematically taught to handle: making room for emotions, making decisions grounded in reality, turning plans into action, recovering from stress, and setting relationship boundaries. You do not need to understand a psychological theory or organize your full life history before starting. Begin with what is happening now.
+It is easy to interpret recurring inner conflict, procrastination, or shame afterward as problems of willpower or character. These experiences often involve skills that no one has explicitly taught us, yet can be learned over time: making room for emotions, making reasoned decisions, turning a large plan into executable steps, handling stress, and setting relationship boundaries.
 
-## Start in ten minutes
+Rewire Yourself begins with a ready-to-use set of methods. Bring in something that is happening now and try a new response with an AI coach. The system then uses results from real life to gradually form your own Practices and personal experience library.
+
+## How it works
+
+### 1. Begin with skills you can learn
+
+The system includes 10 original practices for emotions, decisions, planning, stress recovery, and relationship boundaries. Each practice offers an action you can try now, rather than an idea that only needs to be read and understood.
+
+See the [Foundation Library](foundation/INDEX.md) for the complete set. You usually do not need to choose a practice yourself. The AI coach uses no more than the single practice most relevant to the current situation.
+
+### 2. Practice in real situations
+
+The practice happens in life. You can begin with an intense emotion, a recurring old pattern, a plan you cannot seem to start, or a relationship that needs a boundary.
+
+The AI coach first checks for immediate danger, physical needs, available resources, and missing facts. It then offers one small response that you can reject, change, or stop. When you have enough, the conversation ends so that you can return to life.
+
+### 3. Learn what works for you
+
+After taking an action, you can tell the AI coach what you did and what happened in real life. The system uses that result to keep, simplify, or stop a practice. It creates a Personal Practice only when similar situations recur and reveal a stable personal difference.
+
+```text
+A real situation
+  → try one small response
+  → observe what happens in real life
+  → keep, adjust, stop, or observe further
+  → gradually form personal Practices and an experience library
+```
+
+Accumulating data is not the product's end goal. Its purpose is to learn what works for this person, so that general methods gradually become skills they can use. One success does not automatically become a rule, and the system does not record every conversation simply to build a complete profile.
+
+The goal is to help you gain enough room to choose in important, recurring situations, so that your response fits the current facts, practical needs, and personal values and still feels broadly acceptable afterward. Even when an automatic reaction has already begun, it should become easier to stop escalation, recover, and return to life.
+
+## Get started
 
 ```bash
 git clone https://github.com/lynnete07/rewire-yourself.git
 cd rewire-yourself
 ./scripts/init.sh
-./scripts/validate.sh
 ```
 
 Open the directory in an AI agent that can read local project files, then send:
 
 ```text
-Please read AGENTS.md first.
-I am stuck because ______. Help me handle the immediate situation first, one next step at a time. Do not record this.
+I keep putting something off, and the longer I wait, the worse I feel. I do not know how to begin.
 ```
 
-If you already have the folder locally, start with `./scripts/init.sh`. Initialization does not access the network, install dependencies, or overwrite existing personal files.
+If you already have the folder locally, run `./scripts/init.sh`. Initialization does not access the network, install dependencies, or overwrite existing personal files.
 
-## Three things to remember
-
-1. **When you need help now:** describe what is happening. In-the-moment support is not recorded by default.
-2. **When you have a real result:** tell the agent what you did and what happened. Record it only when it can improve future action.
-3. **When a similar situation repeats:** ask the agent to compare real results. Create a Personal Practice only when general methods are not enough.
-
-The goal is to give you more room to choose in important, recurring situations. A useful response should fit the current facts, practical needs, and personal values, and still feel broadly acceptable afterward. Even when an automatic reaction has already begun, the system should make it easier to stop escalation, recover, and return to life.
-
-## What it provides
-
-- A ready-to-use Foundation Library with 10 original practices for emotions, decisions, planning, stress recovery, and relationship boundaries.
-- An AI coaching entry point that addresses reality first and introduces one practice only when useful. You can reject, change, or stop any practice.
-- A blank personal layer that develops only from preferences you confirm and results from real use.
-- Clear stopping and escalation boundaries, so ordinary difficulties are not automatically treated as psychological problems and self-guided practice does not replace protection or professional support.
-
-## How it becomes personal
-
-```text
-A real situation
-  → one small response you can try now
-  → what happens in real life
-  → keep, simplify, stop, or observe further
-  → create a Personal Practice only when a stable, distinct personal difference appears
-```
-
-One success does not automatically become a rule. The personal layer does not duplicate what a general practice already covers. A Personal Practice preserves differences that genuinely matter for you: recognizable triggers, actions you can carry out, stopping conditions, and a recovery path when an attempt fails.
-
-## Why it is called Rewire Yourself
-
-The name comes from the hope offered by neuroplasticity: people do not have to repeat the responses they have already learned, and new experiences combined with repeated practice can support new learning. The project turns that hope into observable questions: Did you gain another option? Did your response fit reality better? Could you stop escalation and return to life sooner? It does not claim to measure neural change or guarantee a therapeutic outcome.
-
-## Five practice areas
-
-| Area | Practice question |
-| --- | --- |
-| Emotions | When a reaction is intense, how can you regain some room to choose? |
-| Decisions | How can you distinguish facts, unknowns, needs, values, and costs? |
-| Planning | How can you move a large or unclear task toward one visible result? |
-| Stress recovery | How can you reduce load early, stop escalation, and return to life? |
-| Relationship boundaries | How can you make a clear request and carry out a protective action you control? |
-
-See the [Foundation Library](foundation/INDEX.md) for the complete set. You usually do not need to choose a practice yourself. The agent reads only the one most relevant to the current situation.
+You do not need to understand a psychological theory or organize your full life history before starting. Begin with what is happening now.
 
 ## Privacy
 
-After initialization, personal information and usage records live in `contexts/`, which Git ignores. The repository is designed to remain publishable when it contains only fictional examples.
+After initialization, personal information and usage records live in `contexts/`, which Git does not track. The public repository contains only fictional examples.
 
-Local files do not necessarily mean local inference. A cloud AI agent may receive the content it reads. Use the service's privacy policy to decide how much detail to provide. You can say “do not record this” at any time, and you do not need to provide a diagnosis, full history, or long-term goals to begin.
+Local files do not necessarily mean local inference. A cloud AI agent may receive the content it reads. Use the service's privacy policy to decide whether to include sensitive information. In-the-moment support is not recorded by default, and you can say “do not record this” at any time.
 
 See [Privacy and release boundaries](docs/privacy-and-release.md).
 
-## Scope and safety boundaries
+## Safety boundaries
 
 Rewire Yourself is a life skills practice and reflection tool. It does not provide diagnosis, psychotherapy, or crisis intervention, and it does not replace medical, legal, financial, or other professional advice. Its practices do not guarantee that a particular neural pathway will change or that trauma will be healed.
 
 If you or someone else is in immediate danger, prioritize leaving the danger, contacting a trusted person, and using local emergency or crisis support. Seek qualified professional support when a situation continues to worsen, substantially affects basic daily life, or involves self-harm, violence, coercion, severe insomnia, addiction, or similar risks.
 
-## Origin
+## Why I made Rewire Yourself
 
-The project began with a simple realization: many recurring responses associated with inner conflict and shame contain life skills that can be learned, practiced, observed, and adjusted. Reading Steve Peters's *A Path through the Jungle* was an important catalyst, but this project is not an official companion, summary, or substitute for the book. The public repository does not reproduce its text, proprietary models, or chapter structure. See [Origin and boundaries](docs/origin-and-boundaries.md).
+While reading Steve Peters's *A Path through the Jungle*, I realized clearly for the first time that many problems that had left me caught in recurring inner conflict, procrastination, or shame involved skills that could be learned and practiced. No one had taught me how to make room for emotions, make reasoned decisions, plan, or carry a large plan through. People should not have to discover these skills only by chance or after years of struggle. I wanted to turn them into a system that other people could use immediately and gradually make their own.
 
-## For AI agents
+I was diagnosed with ASD as an adult. The diagnosis explained some of the ways I differed from others and changed how I understood learning. Some social and life skills that other people may acquire implicitly while growing up need to be made explicit for me before I can understand and practice them. Learning these skills is not about erasing difference. It is about gaining more choices and relating better to society, other people, and myself.
 
-The project entry point is [AGENTS.md](AGENTS.md). It works with Codex, Claude Code, Cursor, OpenCode, and other agents that can read local files. Because file discovery differs across products, explicitly ask the agent to read `AGENTS.md` first.
+This experience shaped the project's design, but Rewire Yourself does not require a diagnosis and is not limited to autistic people. It is for anyone who wants to turn implicit rules into explicit methods and practice them in real life.
 
-## Development and validation
+The name Rewire Yourself draws hope from neuroplasticity: people do not have to repeat the responses they have already learned. New experiences combined with repeated practice can support new learning and gradually strengthen more helpful responses.
 
-```bash
-./scripts/validate.sh
-```
+The project observes only changes that can be checked in everyday life: Did you gain another option? Did your response fit reality better? Could you stop escalation and return to life sooner? It does not present these changes as measurements of neural change or promises of a therapeutic outcome.
 
-See the [PRD](docs/prd.md) for product scope, [test documentation](docs/test.md) for behavioral tests, and [evidence and limitations](docs/evidence-and-limitations.md) for public claims and source boundaries. The MIT License applies to original content and code in this repository; third-party product and book names remain the property of their respective owners.
+*A Path through the Jungle* was an important catalyst, but this project is not an official companion, summary, or substitute for the book. The public repository does not reproduce its text, proprietary models, or chapter structure. See [Origin and boundaries](docs/origin-and-boundaries.md).
